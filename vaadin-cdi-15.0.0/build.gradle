@@ -24,7 +24,7 @@ jar {
 }
 
 verifyInstrumentation {
-  passes('com.vaadin:vaadin-cdi:[15.0.1,)') {
+  passesOnly('com.vaadin:vaadin-cdi:[15.0.1,)') {
     compile 'jakarta.servlet:jakarta.servlet-api:6.0.0'
   }
   // passes 'javax.servlet:servlet-api:[2.2,2.5]'

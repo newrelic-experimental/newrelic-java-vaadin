@@ -9,7 +9,6 @@ import com.newrelic.api.agent.weaver.Weave;
 import com.newrelic.api.agent.weaver.Weaver;
 import com.vaadin.flow.server.VaadinServlet;
 
-@SuppressWarnings("serial")
 @Weave
 public abstract class CdiVaadinServlet extends VaadinServlet {
 

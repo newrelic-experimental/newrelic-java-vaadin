@@ -24,7 +24,7 @@ jar {
 }
 
 verifyInstrumentation {
-  passes('com.vaadin:vaadin-cdi:[10.0.0,15.0.0)') {
+  passesOnly('com.vaadin:vaadin-cdi:[10.0.0,15.0.0)') {
     compile 'javax.servlet:javax.servlet-api:4.0.1'
   }
   exclude 'com.vaadin:vaadin-cdi:13.0.0'

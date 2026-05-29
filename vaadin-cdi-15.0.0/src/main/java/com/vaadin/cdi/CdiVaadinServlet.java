@@ -9,7 +9,6 @@ import com.vaadin.flow.server.VaadinServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
-@SuppressWarnings("serial")
 @Weave
 public abstract class CdiVaadinServlet extends VaadinServlet {
 
